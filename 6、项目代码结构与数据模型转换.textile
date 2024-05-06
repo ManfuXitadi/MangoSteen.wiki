@@ -1,4 +1,6 @@
 ##  后端项目基本结构详解
+![image](https://github.com/ManfuXitadi/MangoSteen/assets/131450280/b896dc38-b70f-4d6f-ba13-1aa36a330bd4)
+
 ## 数据模型介绍
 ## 如何定义数据模型与Lambok使用
 ## 如何进行数据模型转换详解
